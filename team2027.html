@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027初打ち！ひなクロpresents チーム対抗戦 in 都城 | 一般社団法人ひなたスポーツクロス</title>
+<meta name="description" content="2027年1月11日(月・祝)開催。時間内に取ったポイントで勝負する、テニスの時間制ポイント団体戦。会場:ダンロップテニスコート(都城運動公園)。主催:一般社団法人ひなたスポーツクロス">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Barlow+Condensed:wght@500;600;700&display=swap">
+<style>
+  :root{
+    --paper:#F5F6EF;
+    --paper-raised:#FFFFFF;
+    --ink:#16211B;
+    --ink-soft:#4B564D;
+    --ink-faint:#7C8880;
+    --court:#1F5C45;
+    --court-deep:#123626;
+    --court-tint:#E7EFE6;
+    --ball:#C7D92C;
+    --ball-ink:#3A4300;
+    --line:#DBE1D3;
+    --clay:#AE4230;
+    --clay-tint:#F7E7E2;
+    --shadow: 0 1px 2px rgba(20,30,20,.06), 0 8px 24px rgba(20,30,20,.06);
+    color-scheme: light;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Sans JP","Zen Kaku Gothic New",sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;}
+  .page{max-width:920px;margin:0 auto;padding:0 20px 80px;}
+  h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;text-wrap:balance;margin:0;}
+  a{color:var(--court-deep);}
+  .kicker{
+    font-family:"Barlow Condensed",sans-serif;
+    font-weight:600;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-size:12.5px;
+    color:var(--court-deep);
+  }
+  .tabular{font-variant-numeric:tabular-nums;}
+
+  /* ---------- masthead / hero ---------- */
+  .masthead{
+    background:
+      linear-gradient(160deg, var(--court) 0%, var(--court-deep) 100%);
+    color:#F4F8F1;
+    padding:56px 20px 44px;
+    border-radius:0 0 28px 28px;
+    text-align:center;
+  }
+  .masthead-inner{max-width:760px;margin:0 auto;}
+  .masthead .kicker{color:var(--ball);}
+  .masthead h1{
+    font-size:clamp(28px,6vw,42px);
+    font-weight:900;
+    margin-top:12px;
+    color:#fff;
+  }
+  .masthead .sub{
+    margin-top:12px;
+    font-size:16px;
+    color:#DCE9DF;
+  }
+  .masthead .org{
+    margin-top:6px;
+    font-size:13.5px;
+    color:#BFD6C7;
+  }
+  .cta-row{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:"Zen Kaku Gothic New",sans-serif;
+    font-weight:700;
+    font-size:15.5px;
+    padding:14px 26px;
+    border-radius:11px;
+    border:1px solid transparent;
+    cursor:pointer;
+    text-decoration:none;
+    transition:transform .12s ease, filter .12s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-primary{background:var(--ball);color:var(--ball-ink);}
+  .btn-primary:hover{filter:brightness(1.05);}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.1);}
+  .closed-badge{display:inline-block;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:15.5px;padding:14px 26px;border-radius:11px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);}
+  
+  /* ---------- nav pills ---------- */
+  .subnav{
+    position:sticky;top:0;z-index:20;
+    background:var(--paper);
+    padding:12px 0;
+    display:flex;gap:8px;overflow-x:auto;
+    border-bottom:1px solid var(--line);
+    margin:0 -20px 8px;
+    padding-left:20px;padding-right:20px;
+  }
+  .subnav::-webkit-scrollbar{display:none;}
+  .subnav a{
+    flex:0 0 auto;
+    font-size:13px;font-weight:500;
+    color:var(--ink-soft);
+    text-decoration:none;
+    padding:7px 13px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:var(--paper-raised);
+    white-space:nowrap;
+  }
+  .subnav a.is-cta{color:var(--court-deep);border-color:var(--court);font-weight:700;}
+
+  /* ---------- sections ---------- */
+  section{padding:42px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .section-head{display:flex;align-items:baseline;gap:10px;margin-bottom:18px;}
+  .section-num{font-family:"Barlow Condensed",sans-serif;font-weight:700;color:var(--ink-faint);font-size:14px;}
+  section h2{font-size:22px;font-weight:700;}
+  section .lead{font-size:15px;color:var(--ink-soft);margin:0 0 18px;}
+
+  .photo-placeholder{
+    background:var(--court-tint);
+    border:1.5px dashed var(--court);
+    border-radius:16px;
+    padding:40px 20px;
+    text-align:center;
+    color:var(--court-deep);
+    font-size:13.5px;
+    margin-bottom:18px;
+  }
+  .photo-placeholder b{display:block;font-size:14.5px;margin-bottom:4px;}
+
+  .greeting-box{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:28px;
+    box-shadow:var(--shadow);
+  }
+  .greeting-box .name{margin-top:16px;font-size:13.5px;color:var(--ink-faint);text-align:right;}
+
+  .info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+  }
+  .info-cell{background:var(--paper-raised);padding:16px 18px;}
+  .info-cell .k{font-size:12px;color:var(--ink-faint);letter-spacing:.03em;}
+  .info-cell .v{font-size:15px;margin-top:4px;font-weight:500;}
+
+  .highlight-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:14px;
+  }
+  .highlight-card{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:20px;
+  }
+  .highlight-card .num{
+    font-family:"Barlow Condensed",sans-serif;font-weight:700;
+    font-size:24px;color:var(--ball-ink);background:var(--ball);
+    width:36px;height:36px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:12px;
+  }
+  .highlight-card h3{font-size:15.5px;margin-bottom:6px;}
+  .highlight-card p{font-size:13.5px;color:var(--ink-soft);margin:0;}
+
+  .access-map{
+    background:var(--court-tint);
+    border:1.5px dashed var(--court);
+    border-radius:16px;
+    padding:32px 20px;
+    text-align:center;
+    color:var(--court-deep);
+    font-size:13.5px;
+    margin-top:16px;
+  }
+
+  .sponsor-row{
+    display:flex;flex-wrap:wrap;gap:14px;
+  }
+  .sponsor-chip{
+    background:var(--paper-raised);border:1px solid var(--line);border-radius:12px;
+    padding:16px 22px;font-size:14.5px;font-weight:600;color:var(--ink);
+  }
+
+  .note{
+    display:flex;gap:10px;
+    background:var(--court-tint);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:12px 14px;
+    font-size:13.5px;
+    color:var(--ink-soft);
+    margin-top:14px;
+  }
+  .note b{color:var(--ink);}
+  .note.warn{background:var(--clay-tint);color:var(--clay);border-color:transparent;}
+  .note.warn b{color:var(--clay);}
+
+  .contact-card{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:24px;
+    box-shadow:var(--shadow);
+  }
+  .contact-card .row{display:flex;gap:10px;padding:8px 0;font-size:14.5px;border-bottom:1px solid var(--line);}
+  .contact-card .row:last-child{border-bottom:none;}
+  .contact-card .row .k{width:110px;flex:0 0 auto;color:var(--ink-faint);font-size:13px;}
+
+  footer{padding:36px 0 10px;font-size:12.5px;color:var(--ink-faint);text-align:center;}
+  footer .name{font-weight:700;color:var(--ink-soft);font-size:13.5px;}
+  footer .credit{margin-top:14px;font-size:11.5px;}
+</style>
+<style>
+  .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;}
+  .tt{width:100%;border-collapse:collapse;background:var(--paper-raised);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14.5px;}
+  .tt th,.tt td{padding:11px 16px;border-bottom:1px solid var(--line);text-align:left;}
+  .tt th{width:120px;font-weight:700;color:var(--court-deep);font-variant-numeric:tabular-nums;}
+  .tt tr:last-child th,.tt tr:last-child td{border-bottom:none;}
+  .entry-card{background:var(--court-deep);color:#fff;border-radius:18px;padding:26px;text-align:center;box-shadow:var(--shadow);}
+  .entry-card p{margin:0 0 16px;color:#DCE9DF;font-size:14.5px;}
+  .entry-card .btn{font-size:17px;}
+  ul.plain{margin:0;padding-left:1.2em;font-size:14.5px;}
+  ul.plain li{margin:4px 0;}
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <div class="masthead-inner">
+    <div class="kicker">TENNIS &middot; 時間制ポイント団体戦</div>
+    <h1>2027初打ち！<br>ひなクロpresents<br>チーム対抗戦 in 都城</h1>
+    <div class="sub">テニスなのに、「何ゲーム先取」はなし。 &middot; 2027年1月11日(月・祝)</div>
+    <div class="org">主催:一般社団法人ひなたスポーツクロス &middot; 会場:ダンロップテニスコート(都城運動公園)</div>
+    <div class="cta-row">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSevrhAOo8aRIV_7eKSywO4yzhRvnzxfkH5pJBpAxEdR9JBoAg/viewform" class="btn btn-primary" target="_blank" rel="noopener">参加申込フォームはこちら</a>
+      <a href="#youkou" class="btn btn-ghost">大会要項を見る</a>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+  <nav class="subnav">
+    <a href="#about">ここが面白い</a>
+    <a href="#youkou">大会要項</a>
+    <a href="#schedule">日程</a>
+    <a href="#entry">申込方法</a>
+    <a href="#contact">お問い合わせ</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSevrhAOo8aRIV_7eKSywO4yzhRvnzxfkH5pJBpAxEdR9JBoAg/viewform" class="is-cta" target="_blank" rel="noopener">申込フォーム</a>
+  </nav>
+
+  <section id="about">
+    <div class="section-head"><span class="section-num">01</span><h2>ここが面白い</h2></div>
+    <div class="rules">
+      <div class="highlight-card"><div class="num">1</div><h3>相手は、時計。</h3><p>1本20〜30分の時間制。時間内に1点でも多く取ったチームの勝ちです。</p></div>
+      <div class="highlight-card"><div class="num">2</div><h3>最後まで逆転あり。</h3><p>リードされても、時間が残る限りまだ追いつけます。</p></div>
+      <div class="highlight-card"><div class="num">3</div><h3>16面一斉に勝負。</h3><p>合図で始まり、合図で終わる。同点ならサドンデス1本勝負！</p></div>
+    </div>
+    <div class="note" style="display:block"><b>全チーム4試合。</b>リーグ戦＋順位決定戦で、負けても終わらない1日まるごとのチーム戦です。</div>
+  </section>
+
+  <section id="youkou">
+    <div class="section-head"><span class="section-num">02</span><h2>大会要項</h2></div>
+    <div class="note warn" style="display:block"><b>内容は変更になる場合があります。</b>変更があった場合は、このページでお知らせします。</div>
+    <div class="info-grid" style="margin-top:14px">
+      <div class="info-cell"><div class="k">期日</div><div class="v">2027年1月11日(月・祝)</div></div>
+      <div class="info-cell"><div class="k">会場</div><div class="v">ダンロップテニスコート(都城運動公園) 16面</div></div>
+      <div class="info-cell"><div class="k">主催</div><div class="v">一般社団法人ひなたスポーツクロス</div></div>
+      <div class="info-cell"><div class="k">種目</div><div class="v">男子／女子／ミックス<br><span style="font-size:13px;color:var(--ink-soft)">各種目8チーム程度で実施予定(前後あり)。申込状況により、レベル別または年代別に分ける場合があります。</span></div></div>
+      <div class="info-cell"><div class="k">チーム編成</div><div class="v">1チーム4名以上(最大10名)<br>1対戦は3本勝負、すべてダブルス</div></div>
+      <div class="info-cell"><div class="k">参加料</div><div class="v">1チーム 10,000円<br><span style="font-size:13px;color:var(--ink-soft)">(人数にかかわらず同額)</span></div></div>
+    </div>
+    <h3 style="font-size:16px;margin:22px 0 8px">試合方法</h3>
+    <ul class="plain">
+      <li>1本は時間制。1回戦は20分、2回戦以降は30分。</li>
+      <li>時間内に取ったポイントの合計で勝敗を決めます(ゲームカウントは使いません)。</li>
+      <li>全コート一斉に開始・終了。終了時に同点の場合はサドンデス(1ポイント)。</li>
+      <li>各種目、4チーム×2リーグで予選(3試合)を行い、同じ順位どうしで順位決定戦を行います。</li>
+      <li>対戦の勝敗の決め方(勝ち本数／総ポイント)、出場制限(1人の出場本数、ペアの組み方)、サーブの交代方法などの細かいルールは、後日お知らせします。</li>
+    </ul>
+    <h3 style="font-size:16px;margin:22px 0 8px">賞品</h3>
+    <p style="margin:0;font-size:14.5px">各種目の優勝チームに賞品。賞品は優勝だけでなく、<b>抽選によりどのチームにもチャンスあり！</b></p>
+  </section>
+
+  <section id="schedule">
+    <div class="section-head"><span class="section-num">03</span><h2>日程(予定)</h2></div>
+    <table class="tt">
+      <tr><th>8:15</th><td>受付</td></tr>
+      <tr><th>9:00</th><td>1回戦(20分×3本)</td></tr>
+      <tr><th>10:00</th><td>開会式</td></tr>
+      <tr><th>10:20</th><td>2回戦(30分×3本)</td></tr>
+      <tr><th>12:00</th><td>3回戦(30分×3本)</td></tr>
+      <tr><th>13:40</th><td>4回戦(順位決定戦)</td></tr>
+      <tr><th>15:30頃</th><td>表彰・抽選会</td></tr>
+      <tr><th>16:00頃</th><td>閉会</td></tr>
+    </table>
+    <div class="note" style="display:block">昼休みは設けません。出番のない本の間に、各自で休憩・食事をとってください。天候(霜・雨など)により、開始時刻や試合時間を変更する場合があります。</div>
+  </section>
+
+  <section id="entry">
+    <div class="section-head"><span class="section-num">04</span><h2>申込方法</h2></div>
+    <div class="entry-card">
+      <p>Googleフォームで受け付けています。<br><b style="color:#fff">申込締切:2026年12月31日(木)</b></p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSevrhAOo8aRIV_7eKSywO4yzhRvnzxfkH5pJBpAxEdR9JBoAg/viewform" class="btn btn-primary" target="_blank" rel="noopener">参加申込フォームを開く</a>
+    </div>
+    <ul class="plain" style="margin-top:16px">
+      <li>送信後、入力したメールアドレスに受付メール(編集用リンク付き)が届きます。</li>
+      <li>メンバーの追加・変更は、受付メールのリンクから<b>大会当日(1月11日)8:30まで</b>可能です。</li>
+      <li>編集用リンクを知っている人は誰でも申込内容を変更できるため、チーム外には共有しないでください。</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <div class="section-head"><span class="section-num">05</span><h2>お問い合わせ</h2></div>
+    <div class="contact-card">
+      <div class="row"><div class="k">主催</div><div>一般社団法人ひなたスポーツクロス</div></div>
+      <div class="row"><div class="k">メール</div><div><a href="mailto:info@hinacross.jp">info@hinacross.jp</a></div></div>
+      <div class="row"><div class="k">会場</div><div><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%83%BD%E5%9F%8E%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%20%E3%83%86%E3%83%8B%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%88" target="_blank" rel="noopener">Googleマップで会場の場所を見る</a></div></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="name">2027初打ち！ひなクロpresents チーム対抗戦 in 都城</div>
+    <div>主催:一般社団法人ひなたスポーツクロス</div>
+    <div style="margin-top:10px"><a href="index.html">← トップページへ戻る</a></div>
+    <div class="credit">&copy; 2026 一般社団法人ひなたスポーツクロス</div>
+  </footer>
+</div>
+
+</body>
+</html>
