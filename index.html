@@ -234,6 +234,32 @@
   .soon-card{background:var(--paper-raised);border:1px solid var(--line);border-radius:18px;padding:22px 24px;}
   .soon-card h3{font-size:18px;margin-bottom:6px;}
   .soon-card p{margin:0;font-size:14.5px;color:var(--ink-soft);}
+  .feature{position:relative;overflow:hidden;background:linear-gradient(150deg,#1F5C45 0%,#0E2A1E 100%);color:#fff;border-radius:22px;padding:24px 24px 22px;box-shadow:0 12px 32px rgba(18,54,38,.28);border:3px solid var(--ball);}
+  .feature::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:var(--ball);opacity:.14;}
+  .feature-top{display:flex;gap:8px;flex-wrap:wrap;align-items:center;position:relative;}
+  .feature-badge{background:var(--ball);color:var(--ball-ink);font-weight:900;font-size:13px;padding:5px 14px;border-radius:999px;letter-spacing:.06em;}
+  .feature-count{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;}
+  .feature-main{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:18px;position:relative;}
+  .feature-date{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--ball);color:var(--ball-ink);border-radius:16px;padding:10px 16px;min-width:104px;transform:rotate(-3deg);}
+  .feature-date .d{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:44px;line-height:1;}
+  .feature-date .w{font-weight:900;font-size:14px;}
+  .feature-date .y{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:13px;letter-spacing:.1em;}
+  .feature-title{flex:1;min-width:220px;}
+  .feature-title .pre{font-size:14px;font-weight:700;color:var(--ball);}
+  .feature-title h2{color:#fff;font-size:clamp(26px,5.5vw,34px);font-weight:900;line-height:1.25;margin-top:2px;}
+  .feature-title h2 span{color:var(--ball);font-size:.7em;}
+  .feature-title .catch{margin:6px 0 0;font-size:15.5px;font-weight:700;color:#E8F1EA;}
+  .feature-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:20px;position:relative;}
+  .feature-points div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px 12px;}
+  .feature-points b{display:block;font-size:15px;color:var(--ball);}
+  .feature-points span{font-size:13px;color:#DCE9DF;}
+  .feature-info{margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 18px;position:relative;}
+  .feature-info div{display:flex;gap:10px;font-size:14px;border-bottom:1px dashed rgba(255,255,255,.2);padding:5px 0;}
+  .feature-info dt{color:var(--ball);font-weight:700;min-width:48px;}
+  .feature-info dd{margin:0;color:#fff;}
+  .feature-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;position:relative;}
+  .btn-big{font-size:17px;padding:16px 30px;}
+  .feature-note{margin:14px 0 0;font-size:13.5px;color:#DCE9DF;position:relative;}
 </style>
 </head>
 <body>
@@ -281,14 +307,35 @@
   ============================================================= -->
   <section id="next">
     <div class="section-head"><span class="section-num">02</span><h2>次の大会</h2></div>
-    <div class="entry-card" style="text-align:left">
-      <div class="kicker" style="color:var(--ball)">NEW &middot; 参加受付中</div>
-      <h2 style="color:#fff;font-size:20px;margin:6px 0 8px">2027初打ち！ひなクロpresents チーム対抗戦 in 都城</h2>
-      <p style="margin:0 0 16px;color:#DCE9DF;font-size:14.5px">2027年1月11日(月・祝) &middot; ダンロップテニスコート(都城運動公園)<br>テニスなのに、「何ゲーム先取」はなし。時間内に取ったポイントで勝負する団体戦です。申込締切:12月31日(木)</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a href="team2027.html" class="btn btn-primary">大会要項を見る</a>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSevrhAOo8aRIV_7eKSywO4yzhRvnzxfkH5pJBpAxEdR9JBoAg/viewform" class="btn btn-ghost" target="_blank" rel="noopener">申込フォーム</a>
+    <div class="feature">
+      <div class="feature-top">
+        <span class="feature-badge">参加受付中</span>
+        <span class="feature-count" id="countdown">申込締切 12月31日(木)</span>
       </div>
+      <div class="feature-main">
+        <div class="feature-date"><span class="d">1.11</span><span class="w">月・祝</span><span class="y">2027</span></div>
+        <div class="feature-title">
+          <div class="pre">2027初打ち！ひなクロpresents</div>
+          <h2>チーム対抗戦 <span>in 都城</span></h2>
+          <p class="catch">テニスなのに、「何ゲーム先取」はなし。</p>
+        </div>
+      </div>
+      <div class="feature-points">
+        <div><b>相手は、時計。</b><span>時間内に1点でも多く取ったチームの勝ち</span></div>
+        <div><b>最後まで逆転あり。</b><span>時間が残る限り、まだ追いつける</span></div>
+        <div><b>16面一斉に勝負。</b><span>合図で始まり、合図で終わる</span></div>
+      </div>
+      <dl class="feature-info">
+        <div><dt>会場</dt><dd>ダンロップテニスコート(都城運動公園)</dd></div>
+        <div><dt>種目</dt><dd>男子／女子／ミックス</dd></div>
+        <div><dt>チーム</dt><dd>4〜10名・全試合ダブルス・全チーム4試合</dd></div>
+        <div><dt>参加料</dt><dd>1チーム 10,000円</dd></div>
+      </dl>
+      <div class="feature-cta">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSevrhAOo8aRIV_7eKSywO4yzhRvnzxfkH5pJBpAxEdR9JBoAg/viewform" class="btn btn-primary btn-big" target="_blank" rel="noopener">今すぐ申し込む</a>
+        <a href="team2027.html" class="btn btn-ghost btn-big">大会要項を見る</a>
+      </div>
+      <p class="feature-note">賞品は優勝だけでなく、抽選によりどのチームにもチャンスあり！</p>
     </div>
   </section>
 
@@ -373,5 +420,8 @@
   </footer>
 </div>
 
+<script>
+(function(){try{var el=document.getElementById("countdown");if(!el)return;var end=new Date("2026-12-31T23:59:59+09:00");var now=new Date();var d=Math.ceil((end-now)/86400000);if(d>1){el.textContent="申込締切まで あと"+d+"日（12/31）";}else if(d===1){el.textContent="申込締切は 本日まで（12/31）";}else{el.textContent="申込締切 12月31日(木)";}}catch(e){}})();
+</script>
 </body>
 </html>
