@@ -278,6 +278,14 @@
   .p4-base b{font-family:"Zen Kaku Gothic New",sans-serif;font-size:19px;font-weight:900;color:var(--ball);}
   .p4-base small{color:#BFD6C7;font-size:12.5px;}
   @media (max-width:560px){.pillars4{grid-template-columns:1fr;}.p4-card{padding:14px 12px;}.p4-card p br{display:none;}}
+  .recruit{margin-top:18px;background:#FBFCE8;border:2px solid var(--ball);border-radius:18px;padding:22px 22px 20px;}
+  .recruit-tag{display:inline-block;background:var(--ball);color:var(--ball-ink);font-weight:900;font-size:13px;letter-spacing:.08em;padding:4px 12px;border-radius:999px;}
+  .recruit h3{font-size:20px;font-weight:900;margin:10px 0 8px;color:var(--ink);}
+  .recruit p{margin:0;font-size:14.5px;color:var(--ink-soft);}
+  .recruit p b{color:var(--ink);background:linear-gradient(transparent 60%,rgba(199,217,44,.55) 60%);}
+  .recruit-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;}
+  .btn-outline{background:#fff;color:var(--court-deep);border-color:var(--court);}
+  .btn-outline:hover{background:var(--court-tint);}
 </style>
 </head>
 <body>
@@ -318,7 +326,15 @@
       <div class="p4-card"><h3>始める</h3><p>これから始めたい方が、<br>気軽に始められる</p></div>
     </div>
     <div class="p4-base"><span class="tag">土台</span><b>支える</b><span class="txt">運営を支える方々も、無理なく続けられる。<small>（すべての土台です）</small></span></div>
-    <div class="note" style="display:block"><b>仲間募集：</b>一緒に大会をつくる仲間を募集しています。「こんな大会があったらいいな」「ここをこうしたらもっと良くなる」といった<b>アイデアを出していただくだけでも大歓迎</b>です。大会当日に本部・受付などを手伝っていただける方も募集しています(資格不要・当日は謝礼をお渡しします)。<a href="mailto:info@hinacross.jp">info@hinacross.jp</a> または <a href="https://lin.ee/pREUaS4" target="_blank" rel="noopener">LINE公式アカウント</a> まで、気軽にご連絡ください。</div>
+    <div class="recruit">
+      <div class="recruit-tag">仲間募集</div>
+      <h3>一緒に大会をつくりませんか？</h3>
+      <p>「こんな大会があったらいいな」「ここをこうしたらもっと良くなる」といった<b>アイデアを出していただくだけでも大歓迎</b>です。大会当日に本部・受付などを手伝っていただける方も募集しています(資格不要・当日は謝礼をお渡しします)。</p>
+      <div class="recruit-btns">
+        <a href="https://lin.ee/pREUaS4" target="_blank" rel="noopener" class="btn btn-primary">LINEで気軽に連絡する</a>
+        <a href="mailto:info@hinacross.jp" class="btn btn-outline">メールで連絡する</a>
+      </div>
+    </div>
   </section>
 
   <!-- ============================================================
