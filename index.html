@@ -268,6 +268,16 @@
   .past-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;}
   .past-links a{font-size:13.5px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:999px;border:1px solid var(--court);color:var(--court-deep);}
   .past-links a:hover{background:var(--court-tint);}
+  .pillars4{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px;}
+  .p4-card{background:var(--paper-raised);border:1.5px solid var(--line);border-radius:16px;padding:18px 12px;text-align:center;}
+  .p4-card h3{font-size:22px;font-weight:900;color:var(--court-deep);margin-bottom:6px;}
+  .p4-card p{margin:0;font-size:13.5px;color:var(--ink-soft);line-height:1.6;}
+  .p4-card.is-mid{background:var(--court-tint);border-color:var(--court);}
+  .p4-base{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:12px;background:var(--court-deep);color:#fff;border-radius:14px;padding:14px 18px;font-size:14px;}
+  .p4-base .tag{background:var(--ball);color:var(--ball-ink);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;}
+  .p4-base b{font-family:"Zen Kaku Gothic New",sans-serif;font-size:19px;font-weight:900;color:var(--ball);}
+  .p4-base small{color:#BFD6C7;font-size:12.5px;}
+  @media (max-width:560px){.pillars4{grid-template-columns:1fr;}.p4-card{padding:14px 12px;}.p4-card p br{display:none;}}
 </style>
 </head>
 <body>
@@ -301,12 +311,13 @@
   ============================================================= -->
   <section id="about">
     <div class="section-head"><span class="section-num">01</span><h2>ひなクロとは</h2></div>
-    <p class="lead">選手が<b>もっと楽しめて、もっと強くなれる</b>大会と仕組みをつくるために、2026年10月に宮崎で立ち上げた一般社団法人です。大会の運営をボランティアだけに頼らず、<b>関わる人がきちんと報われる体制</b>で、長く続けていきます。</p>
-    <div class="pillars">
-      <div class="highlight-card"><div class="num">1</div><h3>大会：心から楽しめる大会</h3><p>大人もジュニアも「また出たい」と思える大会に。</p></div>
-      <div class="highlight-card"><div class="num">2</div><h3>強化：頑張る子を応援</h3><p>所属に関係なく、強くなりたい子を支えます。</p></div>
-      <div class="highlight-card"><div class="num">3</div><h3>普及：始める人を増やす</h3><p>テニスに出会うきっかけを届けます。</p></div>
+    <p class="lead">一般社団法人ひなたスポーツクロス（ひなクロ）は、2026年10月に宮崎で設立しました。減少が続くテニス人口に、県協会・各市郡協会の皆様とともに向き合い、テニスを<b>楽しむ</b>方が長く続けられ、<b>強くなりたい</b>選手が後押しされ、これから<b>始めたい</b>方が気軽に始められる環境づくりを目指しています。</p>
+    <div class="pillars4">
+      <div class="p4-card"><h3>続ける</h3><p>楽しむ方が、<br>長く続けられる</p></div>
+      <div class="p4-card is-mid"><h3>強くなる</h3><p>強くなりたい選手が、<br>後押しされる</p></div>
+      <div class="p4-card"><h3>始める</h3><p>これから始めたい方が、<br>気軽に始められる</p></div>
     </div>
+    <div class="p4-base"><span class="tag">土台</span><b>支える</b><span class="txt">運営を支える方々も、無理なく続けられる。<small>（すべての土台です）</small></span></div>
     <div class="note" style="display:block"><b>仲間募集：</b>資格はいりません。会場に来て、本部で一緒に大会を見守ってくれる人を募集しています(当日は謝礼をお渡しします)。<a href="mailto:info@hinacross.jp">info@hinacross.jp</a> まで気軽にご連絡ください。</div>
   </section>
 
